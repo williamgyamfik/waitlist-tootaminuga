@@ -108,7 +108,13 @@ export default function Home() {
         <header className="fixed top-0 left-0 right-0 z-50 border-b border-black/10 bg-white/95 backdrop-blur-md shadow-sm">
           <div className="container mx-auto flex items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
             <Link href="/" className="flex items-center gap-2">
-              <Sparkles className="h-6 w-6 text-green-700" />
+              <Image
+                src="/favicon.ico"
+                alt="TöötaMinuga Logo"
+                width={24}
+                height={24}
+                className="h-6 w-6"
+              />
               <h1 className="text-xl font-bold text-black">TöötaMinuga</h1>
             </Link>
 
